@@ -1,14 +1,12 @@
-\# Git Practice Project
+# Git Practice Project
 
-
-
-\## Name
-
+## Student
 Md. Nazmul Huda
 
+## Features
 
-
-\## Description
-
-This project demonstrates basic Git and GitHub operations including branching, merging, and version control.
-
+- Git repository
+- GitHub
+- Branching
+- Calculator
+- Version Control
