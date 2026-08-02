@@ -7,3 +7,11 @@ Features:
 - Branching
 - Merging
 - GitHub repository management
+
+## Calculator Features
+
+- Add
+- Subtract
+- Multiply
+
+This project demonstrates Git workflow using feature branches.
